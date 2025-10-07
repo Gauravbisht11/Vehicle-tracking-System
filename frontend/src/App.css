@@ -1,0 +1,153 @@
+button {
+  font-size: 1.5rem;
+  padding: 12px 32px;
+  margin-top: 32px;
+}
+
+.landing {
+  background-image: url("./get\ started.png");
+  background-size: cover;
+  /* Ensures the whole image fits */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  height: 100vh;
+  width: 100vw;
+  min-height: 100vh;
+  min-width: 100vw;
+  overflow-y: hidden;
+  overflow-x: hidden;
+  position: fixed;
+  /* Ensures it stays as the background */
+  top: 0;
+  left: 0;
+  z-index: -1;
+  animation: fadeIn 2s ease-in-out;
+
+}
+
+
+.big-text {
+  position: absolute;
+  bottom: 1vw;
+  left: 4vw;
+  padding: 1vw;
+  color: white;
+  font-size: 7vw;
+  font-weight: bold;
+  font-family: 'Barlow Condensed', sans-serif;
+  z-index: 1000;
+  line-height: 1;
+}
+
+#get-started-btn {
+  font-size: 1.5rem;
+  padding: 0.5vw 5vw;
+  position: absolute;
+  bottom: 5vw;
+  left: 74vw;
+  --bs-border-radius: 5vw;
+  font-family: 'open sauce';
+  background-color: red;
+  border: none;
+  outline: none;
+}
+
+.logo-alpha {
+  position: absolute;
+  top: 5vw;
+  left: 5vw;
+  display: flex;
+  align-items: center;
+  color: white;
+  font-size: 4vw;
+}
+
+.long-arrow {
+  transform: scaleX(2);
+  /* Adjust the value as needed */
+  margin-left: 1.1vw;
+}
+
+#icon-text {
+  font-size: 1.5vw;
+  margin-left: 1.1vw;
+  font-family: 'Barlow Condensed', sans-serif;
+}
+
+@media (max-width: 900px) {
+  .big-text {
+    font-size: 15vw;
+    left: 2vw;
+    bottom: 2vw;
+    padding: 2vw;
+  }
+
+  .logo-alpha {
+    top: 2vw;
+    left: 2vw;
+    font-size: 6vw;
+  }
+
+  #icon-text {
+    font-size: 2vw;
+    margin-left: 1.1vw;
+  }
+
+  #get-started-btn {
+
+
+    bottom: 8vw;
+    left: 65vw;
+  }
+}
+
+@media (max-width: 600px) {
+  .big-text {
+    font-size: 22vw;
+    left: 2vw;
+    bottom: 1vw;
+    padding: 2vw;
+    text-align: left;
+  }
+
+  #get-started-btn {
+    left: 44vw;
+    transform: translateX(-75%);
+    padding: 2vw 15vw;
+    font-size: 1rem;
+    bottom: 26vw;
+  }
+
+  .logo-alpha {
+    top: 3vw;
+    left: 3vw;
+    font-size: 9vw;
+  }
+
+  #icon-text {
+    font-size: 3vw;
+    margin-left: 1.1vw;
+  }
+}
+
+
+
+
+@media (max-width: 400px) {
+  #get-started-btn {
+    left: 42vw;
+    transform: translateX(-69%);
+    padding: 2vw 14vw;
+    font-size: 1rem;
+    bottom: 29vw;
+  }
+
+  .big-text {
+    font-size: 22vw;
+    left: 2vw;
+    bottom: 6vw;
+    padding: 2vw;
+    text-align: left;
+  }
+}
